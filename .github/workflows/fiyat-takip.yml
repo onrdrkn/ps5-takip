@@ -2,7 +2,7 @@ name: PS5 Pro Fiyat Takibi
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Her 2 saatte bir çalışır
+    - cron: '*/30 * * * *' # Her 30 dakikada bir çalışır
   workflow_dispatch: # İstediğin zaman manuel tetikleme butonu ekler
 
 permissions:
