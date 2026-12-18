@@ -1,12 +1,12 @@
 # 🎮 PS5 Pro 2 TB Güncel Fiyat Listesi
 
-**Son Güncelleme:** 2026-12-18 19:25 (TSİ) — *Her 30 dakikada bir otomatik taranır*
+**Son Güncelleme:** 2026-12-18 23:41 (TSİ) — *Her 30 dakikada bir otomatik taranır*
 
-🔥 **Şu An En Ucuz:** **88.703,01 TL** (DEMO ELECTRONIC - Akakçe)
+🔥 **Şu An En Ucuz:** **88.604,01 TL** (DEMO ELECTRONIC - Akakçe)
 
 | Sıra | Fiyat | Satıcı / Mağaza | Platform | Bağlantı |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | 88.703,01 TL | DEMO ELECTRONIC | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
+| 1 | 88.604,01 TL | DEMO ELECTRONIC | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 2 | 89.999,00 TL | Ucuzbudur.com | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 3 | 90.584,01 TL | Fly Technology Ankara | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 4 | 90.624,00 TL | FLY TECHNOLOGY | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
