@@ -1,6 +1,6 @@
 # 🎮 PS5 Pro 2 TB Güncel Fiyat Listesi
 
-**Son Güncelleme:** 2026-12-27 05:42 (TSİ) — *Her 30 dakikada bir otomatik taranır*
+**Son Güncelleme:** 2026-12-27 12:43 (TSİ) — *Her 30 dakikada bir otomatik taranır*
 
 🔥 **Şu An En Ucuz:** **88.318,65 TL** (Playroom - Akakçe)
 
@@ -11,9 +11,9 @@
 | 3 | 89.099,01 TL | DEMO ELECTRONIC | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 4 | 89.999,00 TL | Ucuzbudur.com | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 5 | 89.999,00 TL | playroomps | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
-| 6 | 91.999,00 TL | Marmara Store TR | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
+| 6 | 91.999,00 TL | marmarastoretr | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 7 | 91.999,00 TL | kafkasda | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
-| 8 | 91.999,00 TL | marmarastoretr | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
+| 8 | 91.999,00 TL | Marmara Store TR | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 9 | 92.497,00 TL | MR GAME | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 10 | 92.909,05 TL | KAFKASDA | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
 | 11 | 93.031,50 TL | Kafkasda | Akakçe | [Mağazaya Git](https://www.akakce.com/ps5/en-ucuz-pro-2-tb-oyun-konsolu-fiyati,760463233.html) |
