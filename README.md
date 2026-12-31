@@ -1,6 +1,6 @@
 # 🎮 PS5 Pro 2 TB Güncel Fiyat Listesi
 
-**Son Güncelleme:** 2026-12-31 02:45 (TSİ) — *Her 30 dakikada bir otomatik taranır*
+**Son Güncelleme:** 2026-12-31 03:48 (TSİ) — *Her 30 dakikada bir otomatik taranır*
 
 🔥 **Şu An En Ucuz:** **88.599,00 TL** (Play-tech - Akakçe)
 
